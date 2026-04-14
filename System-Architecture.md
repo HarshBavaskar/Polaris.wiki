@@ -1,11 +1,59 @@
 # System Architecture
 
 ## Architecture Diagram
+```mermaid
+flowchart LR
+  subgraph Clients[Client Applications]
+    Dashboard[Dashboard App\nFlutter]
+    Citizen[Citizen App\nFlutter]
+    CameraClient[Camera Client / Ingest Tool]
+    WebHost[Firebase Hosting / Static Web]
+  end
 
+  subgraph Backend[Polaris Backend]
+    API[FastAPI API Server\napp.main]
+    Auth[JWT Auth & Role Guards]
+    Routes[Route Layer\ncamera, citizen, alerts, dashboard, map, safezones, override, admin_ml]
+    Engine[Decision Pipeline\nfeatures + risk + fusion + confidence + ETA]
+    ML[ML Inference\nCNN, LSTM, ensemble, active learning]
+    Uploads[Upload Security\nfilename sanitization + size / type checks]
+    Notifier[Alert Dispatch\nFCM + Valkey + retry worker]
+  end
 
+  subgraph Data[Data & Storage]
+    Mongo[(MongoDB)]
+    Models[(Trained Models\npolaris_cnn.pth / polaris_lstm.pth)]
+    UploadStore[(Upload Storage)]
+    Tokens[(FCM Tokens / Notification State)]
+  end
 
+  subgraph Ops[Deployment & Integrations]
+    Render[Render Deployment]
+    FCM[Firebase Cloud Messaging]
+    Valkey[(Valkey)]
+  end
 
+  Dashboard --> API
+  Citizen --> API
+  CameraClient --> API
 
+  API --> Auth
+  API --> Routes
+  Routes --> Uploads
+  Routes --> Engine
+  Engine --> ML
+  ML --> Models
+  Routes --> Mongo
+  Routes --> UploadStore
+  Routes --> Tokens
+  Engine --> Notifier
+  Notifier --> FCM
+  Notifier --> Valkey
+  FCM --> Dashboard
+  FCM --> Citizen
+
+  Render -. deploys .-> API
+```
 
 ## Architecture Explanation
 
