@@ -1,6 +1,5 @@
 # Polaris Wiki
 
----
 
 ## Overview
 - [[Home]]
