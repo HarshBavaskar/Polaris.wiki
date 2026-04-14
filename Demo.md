@@ -1,11 +1,16 @@
 # Demo
 
-## Video Demo
+## App UI Demos
 
-Add the project demo video link here:
-text <DEMO_VIDEO_LINK>
+<b>Dashboard App</b>
 
----
+<img src="misc/Polaris Dashboard Demo.gif"/>
+
+<b>Citizen App</b>
+
+<img src="misc/Polaris Citizen App Demo.gif" width="250"/>
+
+</div>
 
 ## Screenshots / GIFs
 
