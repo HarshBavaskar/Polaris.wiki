@@ -21,7 +21,7 @@ md ![Citizen App Demo](citizen-app-demo-image-or-gif-link-here)
 ### Health Check
 
 Endpoint:
-```test
+```text
 GET /backend/health
 ```
 Sample response:
