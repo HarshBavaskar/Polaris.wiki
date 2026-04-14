@@ -6,7 +6,6 @@
 - [[Home]]
 - [[Introduction]]
 
----
 
 ## Objectives & Scope
 - [[Objectives-and-Scope]]
