@@ -8,7 +8,7 @@
 
 <b>Citizen App</b>
 
-![Polaris Citizen App](http://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Citizen%20App%20Demo.gif)
+![Polaris Citizen App](https://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Citizen%20App%20Demo.gif)
 
 
 </div>
