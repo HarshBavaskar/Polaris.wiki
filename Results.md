@@ -4,10 +4,6 @@
 ![Dashboard Demo](https://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Dashboard%20Demo.gif)
 ### Citizen App Demo
 ![Citizen App Demo](https://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Citizen%20App%20Demo.gif)
----
-<p align="center">
-  <img src="https://i.ibb.co/1Jjhw84y/Polaris-Logo-Dark.png" alt="Polaris Logo" width="500">
-</p>
 
 ---
 
