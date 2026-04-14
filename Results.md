@@ -1,13 +1,9 @@
 # Results and Output
 
-## Screenshots / GIFs
-
-Add screenshots or GIF links below after uploading them to the GitHub Wiki.
-
 ### Dashboard App Demo
-md ![Dashboard Demo](dashboard-demo-image-or-gif-link-here)
+![Dashboard Demo](https://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Dashboard%20Demo.gif)
 ### Citizen App Demo
-md ![Citizen App Demo](citizen-app-demo-image-or-gif-link-here)
+md ![Citizen App Demo](https://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Citizen%20App%20Demo.gif)
 ### Logo
 
 <p align="center">
