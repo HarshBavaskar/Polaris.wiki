@@ -4,12 +4,6 @@
 
 Add the project demo video link here:
 text <DEMO_VIDEO_LINK>
-Recommended options:
-
-- YouTube unlisted video
-- Google Drive video link
-- GitHub release asset
-- college submission portal link
 
 ---
 
