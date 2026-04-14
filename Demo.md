@@ -4,49 +4,20 @@
 
 <b>Dashboard App</b>
 
-<img src="misc/Polaris Dashboard Demo.gif"/>
+![Polaris Dashboard App](https://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Dashboard%20Demo.gif)
 
 <b>Citizen App</b>
 
-<img src="misc/Polaris Citizen App Demo.gif" width="250"/>
+![Polaris Citizen App](http://github.com/HarshBavaskar/Polaris/blob/main/misc/Polaris%20Citizen%20App%20Demo.gif)
+
 
 </div>
 
 ## Screenshots / GIFs
 
-### Polaris Logo
-
 <p align="center">
   <img src="https://i.ibb.co/1Jjhw84y/Polaris-Logo-Dark.png" alt="Polaris Logo" width="500">
 </p>
-
----
-
-## Dashboard App Demo
-
-Upload the dashboard GIF or screenshot to the Wiki and replace the link:
-md ![Dashboard Demo](dashboard-demo-link-here)
----
-
-## Citizen App Demo
-
-Upload the citizen app GIF or screenshot to the Wiki and replace the link:
-md ![Citizen App Demo](citizen-app-demo-link-here)
----
-
-## Suggested Demo Flow
-
-1. Start the FastAPI backend.
-2. Open the Polaris Dashboard.
-3. Upload or simulate a camera image.
-4. Show the latest risk decision.
-5. Submit a citizen flood report.
-6. Review the report from the authority dashboard.
-7. Submit a help request from the citizen app.
-8. Assign a rescue team from the dashboard.
-9. Trigger or show an alert notification.
-10. Show manual authority override.
-11. Show alert history and map view.
 
 ---
 
