@@ -25,16 +25,11 @@
 
 ## Team Members
 
-| Name | Roll No | GitHub Profile | Contribution Area |
-| --- | --- | --- | --- |
-| Harsh Bavaskar | `2404441` | [@HarshBavaskar](https://github.com/HarshBavaskar) | AI/ML pipeline, dashboard, system architecture |
-| Anisa D'souza | `2407188` | [@AnisaDsouza](https://github.com/anisadsouza) | warning system, notifications, citizen app, FCM integration |
+| Name | GitHub Profile | Contribution Area |
+| --- | --- | --- |
+| Harsh Bavaskar | [@HarshBavaskar](https://github.com/HarshBavaskar) | AI/ML pipeline, dashboard, system architecture |
+| Anisa D'souza | [@AnisaDsouza](https://github.com/anisadsouza) | warning system, notifications, citizen app, FCM integration |
 
----
-
-## Faculty Name
-
-**`Yogesh Jadhav`**
 ---
 
 ## Project Domain
